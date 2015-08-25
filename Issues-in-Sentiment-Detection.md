@@ -11,6 +11,9 @@ Some various discussions around sentiment work Matthew Jockers has done:
 
 - https://rpubs.com/lmullen/syuzhet
 
+- http://www.crsr.net/files/The_Frequency_Domain.html
+- http://www.crsr.net/files/Exploring_Syuzhet.html
+
 **R Code of Corner Cases Annie Swafford Provides**
 
 ```r
