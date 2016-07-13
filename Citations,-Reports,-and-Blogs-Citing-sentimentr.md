@@ -20,4 +20,5 @@
 
 ## Blogs
 
+- [Twitter Sentiment Analysis — Scoring by Sentence](https://blog.exploratory.io/twitter-sentiment-analysis-scoring-by-sentence-b4d455de3560#.kmxwx4mou)
 - []()
