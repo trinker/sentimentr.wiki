@@ -5,7 +5,7 @@
 
 ## Books
 
-- []()
+- [Text Mining with R: A Tidy Approach](http://tidytextmining.com/sentiment.html)
 
 ## Technical Reports
 
@@ -22,4 +22,10 @@
 ## Blogs
 
 - [Twitter Sentiment Analysis — Scoring by Sentence](https://blog.exploratory.io/twitter-sentiment-analysis-scoring-by-sentence-b4d455de3560#.kmxwx4mou)
-- []()
+- [Analyzing Subtitles - Chick Flick or Guy Movie?](https://www.curiousgnu.com/subtitles-target-audience)
+- [Sentiment Analysis with R](http://netnologia.it/2017/03/20/sentiment-analysis-con-r/)  
+- [Web Scraping and Sentiment Analysis of Amazon Reviews](https://justrthings.wordpress.com/2016/08/17/web-scraping-and-sentiment-analysis-of-amazon-reviews/)   
+
+## Competitions
+
+- [Sentiment analysis by artist and word cloud](https://www.kaggle.com/zacharywenz/d/mousehead/songlyrics/sentiment-analysis-by-artist-and-word-cloud/comments)
