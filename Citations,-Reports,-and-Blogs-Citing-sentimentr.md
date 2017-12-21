@@ -34,6 +34,7 @@
 - [Analyzing Subtitles - Chick Flick or Guy Movie?](https://www.curiousgnu.com/subtitles-target-audience)
 - [Sentiment Analysis with R](http://netnologia.it/2017/03/20/sentiment-analysis-con-r/)  
 - [Web Scraping and Sentiment Analysis of Amazon Reviews](https://justrthings.wordpress.com/2016/08/17/web-scraping-and-sentiment-analysis-of-amazon-reviews/)   
+- [Handling ‘Happy’ vs ‘Not Happy’: Better sentiment analysis with sentimentr in R](https://datascienceplus.com/handling-happy-vs-not-happy-better-sentiment-analysis-with-sentimentr-in-r/)   
 
 ## Competitions
 
