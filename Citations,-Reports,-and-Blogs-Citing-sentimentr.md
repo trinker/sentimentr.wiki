@@ -17,7 +17,7 @@
 
 ## Presentations
 
-- []()
+- [Text Analytics with R | Sentiment Analysis with R | Part 1 | Basics](https://www.youtube.com/watch?v=y21yWgMWMc8)
 
 ## Blogs
 
