@@ -17,7 +17,13 @@
 
 ## Presentations
 
-- [Text Analytics with R | Sentiment Analysis with R | Part 1 | Basics](https://www.youtube.com/watch?v=y21yWgMWMc8)
+- []()
+
+## Videos
+
+- [Text Analytics with R | Sentiment Analysis with R | Part 1 | Basics](https://www.youtube.com/watch?v=y21yWgMWMc8)    
+- [Text Analytics with R | Analyzing Sentiments with BoxPlot Chart | Data Science Tutorial](https://www.youtube.com/watch?v=XGYsz5dbOtk)    
+- [Text Analytics with R | Sentiment Analysis on Twitter Data | How to analyze tweets in R](https://www.youtube.com/watch?v=jk8e6RQGzqw)
 
 ## Blogs
 
