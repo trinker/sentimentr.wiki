@@ -30,6 +30,7 @@
 
 ## Blogs
 
+- [The social weather of rOpenSci onboarding system](https://ropensci.org/blog/2018/05/10/onboarding-social-weather/)
 - [Sentiment of the City](http://etachov.io/sotc/2018/01/02/sentiment-of-the-city/)    
 - [Twitter Sentiment Analysis — Scoring by Sentence](https://blog.exploratory.io/twitter-sentiment-analysis-scoring-by-sentence-b4d455de3560#.kmxwx4mou)
 - [Analyzing Subtitles - Chick Flick or Guy Movie?](https://www.curiousgnu.com/subtitles-target-audience)
