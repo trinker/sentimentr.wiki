@@ -31,6 +31,7 @@
 ## Blogs
 
 - [The social weather of rOpenSci onboarding system](https://ropensci.org/blog/2018/05/10/onboarding-social-weather/)
+- [How To Do Sentiment Analysis On Your Favourite Book With R](https://www.mydatahack.com/how-to-do-sentiment-analysis-on-your-favourite-book-with-r/)    
 - [Sentiment of the City](http://etachov.io/sotc/2018/01/02/sentiment-of-the-city/)    
 - [Twitter Sentiment Analysis — Scoring by Sentence](https://blog.exploratory.io/twitter-sentiment-analysis-scoring-by-sentence-b4d455de3560#.kmxwx4mou)
 - [Analyzing Subtitles - Chick Flick or Guy Movie?](https://www.curiousgnu.com/subtitles-target-audience)
@@ -41,3 +42,7 @@
 ## Competitions
 
 - [Sentiment analysis by artist and word cloud](https://www.kaggle.com/zacharywenz/d/mousehead/songlyrics/sentiment-analysis-by-artist-and-word-cloud/comments)
+
+## Data Sets 
+
+- [Hansard Speeches and Sentiment V2.1](https://evanodell.com/hansard-speeches-and-sentiment-v2.1/)
